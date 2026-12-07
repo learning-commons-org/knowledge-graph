@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://learningcommons.org/" target="_blank">Learning Commons</a>
    •
-  <a href="https://platform.learningcommons.org/login?tab=signin" target="_blank">Platform</a>
+  <a href="https://platform.learningcommons.org/" target="_blank">Platform</a>
   •
   <a href="https://docs.learningcommons.org/knowledge-graph/understanding-knowledge-graph/introduction/" target="_blank">Docs</a>
 </p>
