@@ -1,5 +1,29 @@
 ## Changelog
 
+## Knowledge Graph [v1.18.0](https://github.com/learning-commons-org/knowledge-graph/compare/v1.17.0...v1.18.0) (2026-12-17)
+
+**December 17, 2026**
+
+### Data v1.18.0
+
+#### Data updates
+
+- Updated [U.S. academic standards crosswalks](https://docs.learningcommons.org/knowledge-graph/datasets/standards/us-academic-standards-crosswalks) to count learning components aligned to substandards
+  - Added Math and English Language Arts (ELA) crosswalks for standards whose learning components are on their substandards
+  - Updated scores on existing Math crosswalks
+- Made fixes and updates to [Math learning components](https://docs.learningcommons.org/knowledge-graph/datasets/learning-components/math-learning-components/dataset)
+  - New Jersey
+    - Updated 7 alignments to learning components (learning components unchanged)
+    - Removed 13 alignments on 7 standards that are no longer in the state's standards frameworks (3.MD.C.5, 3.MD.C.5a, 3.MD.C.5b, 3.MD.C.6, 3.MD.C.7, K.MD.B.3, N.RN.B.3)
+    - Pointed standards 7.SP.A.1 and 7.SP.A.2 back to their current IDs
+  - Completed alignments to South Carolina standards for all grades, with crosswalks to Common Core State Standards (CCSS) standards in [U.S. academic standards crosswalks](https://docs.learningcommons.org/knowledge-graph/datasets/standards/us-academic-standards-crosswalks)
+  - Realigned North Carolina standards that were split into substandards
+- Added `status` and `dateRetired` fields to [`LearningComponent`](https://docs.learningcommons.org/knowledge-graph/schemas/learning-components#learningcomponent) entities and [`supports`](https://docs.learningcommons.org/knowledge-graph/schemas/learning-components#supports) relationships
+- Added pending 2026 standards frameworks for Ohio (Social Studies), Oregon (English Language Arts (ELA)), South Dakota (Math), and Washington (English Language Arts (ELA)) to [U.S. academic standards](https://docs.learningcommons.org/knowledge-graph/datasets/standards/us-academic-standards)
+- Implemented changes to make standards framework and standards framework item identifiers stable across all future releases
+  - [`StandardsFramework`](https://docs.learningcommons.org/knowledge-graph/schemas/standards#standardsframework) and [`StandardsFrameworkItem`](https://docs.learningcommons.org/knowledge-graph/schemas/standards#standardsframeworkitem) identifiers are now based on `caseIdentifierUUID` only, so they no longer change when a publisher's CASE URI or statement code changes
+  - Relationship identifiers no longer include `description`, so they no longer change when description text is edited
+
 ## Knowledge Graph [v1.17.0](https://github.com/learning-commons-org/knowledge-graph/compare/v1.16.0...v1.17.0) (2026-11-10)
 
 **November 11, 2026**
